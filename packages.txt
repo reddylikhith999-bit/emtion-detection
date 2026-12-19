@@ -1,3 +1,4 @@
-(echo libgl1&echo libglib2.0-0)>packages.txt
+break>packages.txt
+echo libgl1>>packages.txt
+echo libglib2.0-0>>packages.txt
 type packages.txt
-
