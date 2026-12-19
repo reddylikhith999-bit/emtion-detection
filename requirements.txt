@@ -1,7 +1,9 @@
-streamlit
-opencv-python-headless==4.10.0.84
-mediapipe==0.10.35
-deepface==0.0.93
-numpy==1.26.4
-tensorflow==2.16.2
-tf-keras==2.16.0
+cd /d "path\to\emtion-detection"
+(
+echo streamlit
+echo opencv-python-headless==4.10.0.84
+echo mediapipe==0.10.35
+echo deepface==0.0.93
+echo numpy==1.26.4
+echo tensorflow==2.16.2
+) > requirements.txt
